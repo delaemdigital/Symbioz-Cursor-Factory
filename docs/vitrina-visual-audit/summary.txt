@@ -1,10 +1,10 @@
-Generated: 2026-11-28T21:42:49.529Z
+Generated: 2026-11-29T03:01:17.190Z
 Base URL: https://www.delaemdigital.com
 Scope: full
 Captures: 182
-Navigation failures: 27
-HTTP status failures: 153
+Navigation failures: 41
+HTTP status failures: 139
 Horizontal overflow: 0
 Broken images: 0
-Browser errors: 360
+Browser errors: 362
 CLS > 0.1: 1

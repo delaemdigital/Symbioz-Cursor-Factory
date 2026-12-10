@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-09T12:42:46.757Z",
+  "generatedAt": "2026-12-10T04:06:16.314Z",
   "baseUrl": "https://www.delaemdigital.com",
   "scope": "full",
   "screenshots": [
     "visual-audit/desktop-1440/premium-tech--store.png",
     "visual-audit/desktop-1440/electronics--store.png",
+    "visual-audit/desktop-1440/home.png",
     "visual-audit/desktop-1440/premium-tech--seller-panel.png",
     "visual-audit/desktop-1440/electronics--seller-panel.png",
-    "visual-audit/desktop-1440/home.png",
     "visual-audit/desktop-1440/premium-tech--buyer-account.png",
     "visual-audit/desktop-1440/electronics--buyer-account.png",
     "visual-audit/desktop-1440/furniture--store.png",
-    "visual-audit/desktop-1440/farm--store.png",
     "visual-audit/desktop-1440/cars--store.png",
+    "visual-audit/desktop-1440/farm--store.png",
     "visual-audit/desktop-1440/furniture--seller-panel.png",
     "visual-audit/desktop-1440/farm--seller-panel.png",
     "visual-audit/desktop-1440/cars--seller-panel.png",
@@ -38,14 +38,14 @@
     "visual-audit/desktop-1440/shoes--buyer-account.png",
     "visual-audit/desktop-1440/jewelry--buyer-account.png",
     "visual-audit/desktop-1440/kids--store.png",
-    "visual-audit/desktop-1440/home--store.png",
-    "visual-audit/desktop-1440/tableware--store.png",
     "visual-audit/desktop-1440/kids--seller-panel.png",
-    "visual-audit/desktop-1440/home--seller-panel.png",
-    "visual-audit/desktop-1440/tableware--seller-panel.png",
+    "visual-audit/desktop-1440/tableware--store.png",
+    "visual-audit/desktop-1440/home--store.png",
     "visual-audit/desktop-1440/kids--buyer-account.png",
-    "visual-audit/desktop-1440/home--buyer-account.png",
+    "visual-audit/desktop-1440/tableware--seller-panel.png",
+    "visual-audit/desktop-1440/home--seller-panel.png",
     "visual-audit/desktop-1440/tableware--buyer-account.png",
+    "visual-audit/desktop-1440/home--buyer-account.png",
     "visual-audit/desktop-1440/lighting--store.png",
     "visual-audit/desktop-1440/plumbing--store.png",
     "visual-audit/desktop-1440/doors--store.png",
@@ -74,9 +74,9 @@
     "visual-audit/desktop-1440/sport--buyer-account.png",
     "visual-audit/desktop-1440/books--buyer-account.png",
     "visual-audit/desktop-1440/gifts--store.png",
+    "visual-audit/desktop-1440/gifts--seller-panel.png",
     "visual-audit/desktop-1440/coffee--store.png",
     "visual-audit/desktop-1440/bakery--store.png",
-    "visual-audit/desktop-1440/gifts--seller-panel.png",
     "visual-audit/desktop-1440/coffee--seller-panel.png",
     "visual-audit/desktop-1440/bakery--seller-panel.png",
     "visual-audit/desktop-1440/gifts--buyer-account.png",
@@ -95,96 +95,96 @@
     "visual-audit/mobile-390/home.png",
     "visual-audit/mobile-390/premium-tech--store.png",
     "visual-audit/desktop-1440/b2b-wholesale--seller-panel.png",
-    "visual-audit/mobile-390/premium-tech--seller-panel.png",
     "visual-audit/mobile-390/electronics--store.png",
-    "visual-audit/mobile-390/electronics--seller-panel.png",
+    "visual-audit/mobile-390/premium-tech--seller-panel.png",
     "visual-audit/desktop-1440/b2b-wholesale--buyer-account.png",
+    "visual-audit/mobile-390/electronics--seller-panel.png",
     "visual-audit/mobile-390/premium-tech--buyer-account.png",
     "visual-audit/mobile-390/furniture--store.png",
     "visual-audit/mobile-390/electronics--buyer-account.png",
     "visual-audit/mobile-390/farm--store.png",
     "visual-audit/mobile-390/furniture--seller-panel.png",
-    "visual-audit/mobile-390/farm--seller-panel.png",
     "visual-audit/mobile-390/cars--store.png",
-    "visual-audit/mobile-390/cars--seller-panel.png",
+    "visual-audit/mobile-390/farm--seller-panel.png",
     "visual-audit/mobile-390/furniture--buyer-account.png",
+    "visual-audit/mobile-390/cars--seller-panel.png",
     "visual-audit/mobile-390/farm--buyer-account.png",
     "visual-audit/mobile-390/auto-parts--store.png",
-    "visual-audit/mobile-390/tires--store.png",
-    "visual-audit/mobile-390/cars--buyer-account.png",
     "visual-audit/mobile-390/auto-parts--seller-panel.png",
+    "visual-audit/mobile-390/cars--buyer-account.png",
+    "visual-audit/mobile-390/tires--store.png",
     "visual-audit/mobile-390/tires--seller-panel.png",
     "visual-audit/mobile-390/cosmetics--store.png",
-    "visual-audit/mobile-390/cosmetics--seller-panel.png",
     "visual-audit/mobile-390/auto-parts--buyer-account.png",
+    "visual-audit/mobile-390/cosmetics--seller-panel.png",
     "visual-audit/mobile-390/tires--buyer-account.png",
-    "visual-audit/mobile-390/cosmetics--buyer-account.png",
     "visual-audit/mobile-390/fashion--store.png",
     "visual-audit/mobile-390/shoes--store.png",
-    "visual-audit/mobile-390/jewelry--store.png",
     "visual-audit/mobile-390/fashion--seller-panel.png",
     "visual-audit/mobile-390/shoes--seller-panel.png",
-    "visual-audit/mobile-390/jewelry--seller-panel.png",
     "visual-audit/mobile-390/fashion--buyer-account.png",
     "visual-audit/mobile-390/shoes--buyer-account.png",
-    "visual-audit/mobile-390/jewelry--buyer-account.png",
+    "visual-audit/mobile-390/jewelry--store.png",
     "visual-audit/mobile-390/kids--store.png",
+    "visual-audit/mobile-390/jewelry--seller-panel.png",
+    "visual-audit/mobile-390/kids--seller-panel.png",
+    "visual-audit/mobile-390/jewelry--buyer-account.png",
+    "visual-audit/mobile-390/kids--buyer-account.png",
     "visual-audit/mobile-390/home--store.png",
     "visual-audit/mobile-390/tableware--store.png",
-    "visual-audit/mobile-390/kids--seller-panel.png",
     "visual-audit/mobile-390/home--seller-panel.png",
     "visual-audit/mobile-390/tableware--seller-panel.png",
-    "visual-audit/mobile-390/kids--buyer-account.png",
     "visual-audit/mobile-390/home--buyer-account.png",
     "visual-audit/mobile-390/tableware--buyer-account.png",
     "visual-audit/mobile-390/lighting--store.png",
-    "visual-audit/mobile-390/plumbing--store.png",
-    "visual-audit/mobile-390/doors--store.png",
     "visual-audit/mobile-390/lighting--seller-panel.png",
+    "visual-audit/mobile-390/plumbing--store.png",
     "visual-audit/mobile-390/plumbing--seller-panel.png",
-    "visual-audit/mobile-390/doors--seller-panel.png",
     "visual-audit/mobile-390/lighting--buyer-account.png",
+    "visual-audit/mobile-390/doors--store.png",
     "visual-audit/mobile-390/plumbing--buyer-account.png",
-    "visual-audit/mobile-390/doors--buyer-account.png",
+    "visual-audit/mobile-390/doors--seller-panel.png",
     "visual-audit/mobile-390/building--store.png",
-    "visual-audit/mobile-390/tools--store.png",
     "visual-audit/mobile-390/building--seller-panel.png",
+    "visual-audit/mobile-390/doors--buyer-account.png",
+    "visual-audit/mobile-390/building--buyer-account.png",
+    "visual-audit/mobile-390/tools--store.png",
     "visual-audit/mobile-390/flowers--store.png",
     "visual-audit/mobile-390/tools--seller-panel.png",
     "visual-audit/mobile-390/flowers--seller-panel.png",
     "visual-audit/mobile-390/tools--buyer-account.png",
-    "visual-audit/mobile-390/building--buyer-account.png",
     "visual-audit/mobile-390/flowers--buyer-account.png",
-    "visual-audit/mobile-390/sport--store.png",
     "visual-audit/mobile-390/pets--store.png",
-    "visual-audit/mobile-390/books--store.png",
+    "visual-audit/mobile-390/sport--store.png",
     "visual-audit/mobile-390/pets--seller-panel.png",
     "visual-audit/mobile-390/sport--seller-panel.png",
-    "visual-audit/mobile-390/books--seller-panel.png",
-    "visual-audit/mobile-390/sport--buyer-account.png",
     "visual-audit/mobile-390/pets--buyer-account.png",
-    "visual-audit/mobile-390/books--buyer-account.png",
+    "visual-audit/mobile-390/sport--buyer-account.png",
+    "visual-audit/mobile-390/books--store.png",
     "visual-audit/mobile-390/gifts--store.png",
-    "visual-audit/mobile-390/coffee--store.png",
-    "visual-audit/mobile-390/bakery--store.png",
+    "visual-audit/mobile-390/books--seller-panel.png",
     "visual-audit/mobile-390/gifts--seller-panel.png",
-    "visual-audit/mobile-390/coffee--seller-panel.png",
-    "visual-audit/mobile-390/bakery--seller-panel.png",
+    "visual-audit/mobile-390/books--buyer-account.png",
     "visual-audit/mobile-390/gifts--buyer-account.png",
+    "visual-audit/mobile-390/coffee--store.png",
+    "visual-audit/mobile-390/coffee--seller-panel.png",
+    "visual-audit/mobile-390/bakery--store.png",
+    "visual-audit/mobile-390/bakery--seller-panel.png",
     "visual-audit/mobile-390/coffee--buyer-account.png",
     "visual-audit/mobile-390/bakery--buyer-account.png",
     "visual-audit/mobile-390/meat-fish--store.png",
-    "visual-audit/mobile-390/food-delivery--store.png",
-    "visual-audit/mobile-390/optics--store.png",
     "visual-audit/mobile-390/meat-fish--seller-panel.png",
+    "visual-audit/mobile-390/food-delivery--store.png",
     "visual-audit/mobile-390/food-delivery--seller-panel.png",
-    "visual-audit/mobile-390/optics--seller-panel.png",
     "visual-audit/mobile-390/meat-fish--buyer-account.png",
     "visual-audit/mobile-390/food-delivery--buyer-account.png",
-    "visual-audit/mobile-390/optics--buyer-account.png",
+    "visual-audit/mobile-390/optics--store.png",
     "visual-audit/mobile-390/b2b-wholesale--store.png",
+    "visual-audit/mobile-390/optics--seller-panel.png",
     "visual-audit/mobile-390/b2b-wholesale--seller-panel.png",
-    "visual-audit/mobile-390/b2b-wholesale--buyer-account.png"
+    "visual-audit/mobile-390/optics--buyer-account.png",
+    "visual-audit/mobile-390/b2b-wholesale--buyer-account.png",
+    "visual-audit/mobile-390/cosmetics--buyer-account.png"
   ],
   "pages": [
     {
@@ -1927,7 +1927,7 @@
       "layoutShifts": [
         {
           "value": 0.0332920524691358,
-          "time": 1474.5999999999913
+          "time": 1830.7000000000116
         }
       ],
       "nextErrorOverlay": false,
@@ -3349,12 +3349,12 @@
         "width": 390,
         "height": 844
       },
-      "status": 404,
-      "navigationError": null,
+      "status": null,
+      "navigationError": "page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=b2b-wholesale\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=b2b-wholesale\", waiting until \"domcontentloaded\"\n",
       "screenshotPath": "visual-audit/mobile-390/b2b-wholesale--buyer-account.png",
-      "title": "Страница не найдена | Делаем Диджитал",
-      "finalUrl": "https://delaemdigital.com/buyer?store=b2b-wholesale",
-      "textLength": 123,
+      "title": "",
+      "finalUrl": "chrome-error://chromewebdata/",
+      "textLength": 0,
       "viewportWidth": 390,
       "scrollWidth": 390,
       "scrollHeight": 844,
@@ -3364,15 +3364,16 @@
       "cls": 0,
       "layoutShifts": [],
       "nextErrorOverlay": false,
-      "consoleErrors": [
-        "Failed to load resource: the server responded with a status of 404 ()",
-        "Failed to load resource: the server responded with a status of 404 ()"
-      ],
+      "consoleErrors": [],
       "pageErrors": [
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/b2b-wholesale\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/b2b-wholesale\", waiting until \"domcontentloaded\"\n"
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/b2b-wholesale\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/b2b-wholesale\", waiting until \"domcontentloaded\"\n",
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/b2b-wholesale/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/b2b-wholesale/manage\", waiting until \"domcontentloaded\"\n",
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=b2b-wholesale\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=b2b-wholesale\", waiting until \"domcontentloaded\"\n"
       ],
       "requestFailures": [
-        "GET https://www.delaemdigital.com/demo/b2b-wholesale — net::ERR_TIMED_OUT"
+        "GET https://www.delaemdigital.com/demo/b2b-wholesale — net::ERR_TIMED_OUT",
+        "GET https://www.delaemdigital.com/demo/b2b-wholesale/manage — net::ERR_TIMED_OUT",
+        "GET https://www.delaemdigital.com/buyer?store=b2b-wholesale — net::ERR_TIMED_OUT"
       ]
     },
     {
@@ -3382,12 +3383,12 @@
         "width": 390,
         "height": 844
       },
-      "status": 404,
-      "navigationError": null,
+      "status": null,
+      "navigationError": "page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/b2b-wholesale/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/b2b-wholesale/manage\", waiting until \"domcontentloaded\"\n",
       "screenshotPath": "visual-audit/mobile-390/b2b-wholesale--seller-panel.png",
-      "title": "Страница не найдена | Делаем Диджитал",
-      "finalUrl": "https://delaemdigital.com/demo/b2b-wholesale/manage",
-      "textLength": 123,
+      "title": "",
+      "finalUrl": "chrome-error://chromewebdata/",
+      "textLength": 0,
       "viewportWidth": 390,
       "scrollWidth": 390,
       "scrollHeight": 844,
@@ -3397,15 +3398,16 @@
       "cls": 0,
       "layoutShifts": [],
       "nextErrorOverlay": false,
-      "consoleErrors": [
-        "Failed to load resource: the server responded with a status of 404 ()",
-        "Failed to load resource: the server responded with a status of 404 ()"
-      ],
+      "consoleErrors": [],
       "pageErrors": [
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/b2b-wholesale\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/b2b-wholesale\", waiting until \"domcontentloaded\"\n"
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/b2b-wholesale\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/b2b-wholesale\", waiting until \"domcontentloaded\"\n",
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/b2b-wholesale/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/b2b-wholesale/manage\", waiting until \"domcontentloaded\"\n",
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=b2b-wholesale\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=b2b-wholesale\", waiting until \"domcontentloaded\"\n"
       ],
       "requestFailures": [
-        "GET https://www.delaemdigital.com/demo/b2b-wholesale — net::ERR_TIMED_OUT"
+        "GET https://www.delaemdigital.com/demo/b2b-wholesale — net::ERR_TIMED_OUT",
+        "GET https://www.delaemdigital.com/demo/b2b-wholesale/manage — net::ERR_TIMED_OUT",
+        "GET https://www.delaemdigital.com/buyer?store=b2b-wholesale — net::ERR_TIMED_OUT"
       ]
     },
     {
@@ -3430,15 +3432,16 @@
       "cls": 0,
       "layoutShifts": [],
       "nextErrorOverlay": false,
-      "consoleErrors": [
-        "Failed to load resource: the server responded with a status of 404 ()",
-        "Failed to load resource: the server responded with a status of 404 ()"
-      ],
+      "consoleErrors": [],
       "pageErrors": [
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/b2b-wholesale\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/b2b-wholesale\", waiting until \"domcontentloaded\"\n"
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/b2b-wholesale\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/b2b-wholesale\", waiting until \"domcontentloaded\"\n",
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/b2b-wholesale/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/b2b-wholesale/manage\", waiting until \"domcontentloaded\"\n",
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=b2b-wholesale\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=b2b-wholesale\", waiting until \"domcontentloaded\"\n"
       ],
       "requestFailures": [
-        "GET https://www.delaemdigital.com/demo/b2b-wholesale — net::ERR_TIMED_OUT"
+        "GET https://www.delaemdigital.com/demo/b2b-wholesale — net::ERR_TIMED_OUT",
+        "GET https://www.delaemdigital.com/demo/b2b-wholesale/manage — net::ERR_TIMED_OUT",
+        "GET https://www.delaemdigital.com/buyer?store=b2b-wholesale — net::ERR_TIMED_OUT"
       ]
     },
     {
@@ -3448,12 +3451,12 @@
         "width": 390,
         "height": 844
       },
-      "status": null,
-      "navigationError": "page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=bakery\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=bakery\", waiting until \"domcontentloaded\"\n",
+      "status": 404,
+      "navigationError": null,
       "screenshotPath": "visual-audit/mobile-390/bakery--buyer-account.png",
-      "title": "",
-      "finalUrl": "chrome-error://chromewebdata/",
-      "textLength": 0,
+      "title": "Страница не найдена | Делаем Диджитал",
+      "finalUrl": "https://delaemdigital.com/buyer?store=bakery",
+      "textLength": 123,
       "viewportWidth": 390,
       "scrollWidth": 390,
       "scrollHeight": 844,
@@ -3463,16 +3466,15 @@
       "cls": 0,
       "layoutShifts": [],
       "nextErrorOverlay": false,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "Failed to load resource: the server responded with a status of 404 ()"
+      ],
       "pageErrors": [
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/bakery\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/bakery\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/bakery/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/bakery/manage\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=bakery\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=bakery\", waiting until \"domcontentloaded\"\n"
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/bakery\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/bakery\", waiting until \"domcontentloaded\"\n"
       ],
       "requestFailures": [
-        "GET https://www.delaemdigital.com/demo/bakery — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/demo/bakery/manage — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/buyer?store=bakery — net::ERR_TIMED_OUT"
+        "GET https://www.delaemdigital.com/demo/bakery — net::ERR_TIMED_OUT"
       ]
     },
     {
@@ -3482,12 +3484,12 @@
         "width": 390,
         "height": 844
       },
-      "status": null,
-      "navigationError": "page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/bakery/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/bakery/manage\", waiting until \"domcontentloaded\"\n",
+      "status": 404,
+      "navigationError": null,
       "screenshotPath": "visual-audit/mobile-390/bakery--seller-panel.png",
-      "title": "",
-      "finalUrl": "chrome-error://chromewebdata/",
-      "textLength": 0,
+      "title": "Страница не найдена | Делаем Диджитал",
+      "finalUrl": "https://delaemdigital.com/demo/bakery/manage",
+      "textLength": 123,
       "viewportWidth": 390,
       "scrollWidth": 390,
       "scrollHeight": 844,
@@ -3497,16 +3499,15 @@
       "cls": 0,
       "layoutShifts": [],
       "nextErrorOverlay": false,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "Failed to load resource: the server responded with a status of 404 ()"
+      ],
       "pageErrors": [
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/bakery\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/bakery\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/bakery/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/bakery/manage\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=bakery\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=bakery\", waiting until \"domcontentloaded\"\n"
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/bakery\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/bakery\", waiting until \"domcontentloaded\"\n"
       ],
       "requestFailures": [
-        "GET https://www.delaemdigital.com/demo/bakery — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/demo/bakery/manage — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/buyer?store=bakery — net::ERR_TIMED_OUT"
+        "GET https://www.delaemdigital.com/demo/bakery — net::ERR_TIMED_OUT"
       ]
     },
     {
@@ -3531,16 +3532,15 @@
       "cls": 0,
       "layoutShifts": [],
       "nextErrorOverlay": false,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "Failed to load resource: the server responded with a status of 404 ()"
+      ],
       "pageErrors": [
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/bakery\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/bakery\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/bakery/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/bakery/manage\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=bakery\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=bakery\", waiting until \"domcontentloaded\"\n"
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/bakery\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/bakery\", waiting until \"domcontentloaded\"\n"
       ],
       "requestFailures": [
-        "GET https://www.delaemdigital.com/demo/bakery — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/demo/bakery/manage — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/buyer?store=bakery — net::ERR_TIMED_OUT"
+        "GET https://www.delaemdigital.com/demo/bakery — net::ERR_TIMED_OUT"
       ]
     },
     {
@@ -3669,14 +3669,11 @@
       "nextErrorOverlay": false,
       "consoleErrors": [
         "Failed to load resource: the server responded with a status of 404 ()",
+        "Failed to load resource: the server responded with a status of 404 ()",
         "Failed to load resource: the server responded with a status of 404 ()"
       ],
-      "pageErrors": [
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/building\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/building\", waiting until \"domcontentloaded\"\n"
-      ],
-      "requestFailures": [
-        "GET https://www.delaemdigital.com/demo/building — net::ERR_TIMED_OUT"
-      ]
+      "pageErrors": [],
+      "requestFailures": []
     },
     {
       "state": "building--seller-panel",
@@ -3702,14 +3699,11 @@
       "nextErrorOverlay": false,
       "consoleErrors": [
         "Failed to load resource: the server responded with a status of 404 ()",
+        "Failed to load resource: the server responded with a status of 404 ()",
         "Failed to load resource: the server responded with a status of 404 ()"
       ],
-      "pageErrors": [
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/building\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/building\", waiting until \"domcontentloaded\"\n"
-      ],
-      "requestFailures": [
-        "GET https://www.delaemdigital.com/demo/building — net::ERR_TIMED_OUT"
-      ]
+      "pageErrors": [],
+      "requestFailures": []
     },
     {
       "state": "building--store",
@@ -3718,12 +3712,12 @@
         "width": 390,
         "height": 844
       },
-      "status": null,
-      "navigationError": "page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/building\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/building\", waiting until \"domcontentloaded\"\n",
+      "status": 404,
+      "navigationError": null,
       "screenshotPath": "visual-audit/mobile-390/building--store.png",
-      "title": "",
-      "finalUrl": "chrome-error://chromewebdata/",
-      "textLength": 0,
+      "title": "Страница не найдена | Делаем Диджитал",
+      "finalUrl": "https://delaemdigital.com/demo/building",
+      "textLength": 123,
       "viewportWidth": 390,
       "scrollWidth": 390,
       "scrollHeight": 844,
@@ -3735,14 +3729,11 @@
       "nextErrorOverlay": false,
       "consoleErrors": [
         "Failed to load resource: the server responded with a status of 404 ()",
+        "Failed to load resource: the server responded with a status of 404 ()",
         "Failed to load resource: the server responded with a status of 404 ()"
       ],
-      "pageErrors": [
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/building\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/building\", waiting until \"domcontentloaded\"\n"
-      ],
-      "requestFailures": [
-        "GET https://www.delaemdigital.com/demo/building — net::ERR_TIMED_OUT"
-      ]
+      "pageErrors": [],
+      "requestFailures": []
     },
     {
       "state": "cars--buyer-account",
@@ -3853,12 +3844,12 @@
         "width": 390,
         "height": 844
       },
-      "status": null,
-      "navigationError": "page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=coffee\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=coffee\", waiting until \"domcontentloaded\"\n",
+      "status": 404,
+      "navigationError": null,
       "screenshotPath": "visual-audit/mobile-390/coffee--buyer-account.png",
-      "title": "",
-      "finalUrl": "chrome-error://chromewebdata/",
-      "textLength": 0,
+      "title": "Страница не найдена | Делаем Диджитал",
+      "finalUrl": "https://delaemdigital.com/buyer?store=coffee",
+      "textLength": 123,
       "viewportWidth": 390,
       "scrollWidth": 390,
       "scrollHeight": 844,
@@ -3868,16 +3859,15 @@
       "cls": 0,
       "layoutShifts": [],
       "nextErrorOverlay": false,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "Failed to load resource: the server responded with a status of 404 ()"
+      ],
       "pageErrors": [
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/coffee\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/coffee\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/coffee/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/coffee/manage\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=coffee\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=coffee\", waiting until \"domcontentloaded\"\n"
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/coffee\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/coffee\", waiting until \"domcontentloaded\"\n"
       ],
       "requestFailures": [
-        "GET https://www.delaemdigital.com/demo/coffee — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/demo/coffee/manage — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/buyer?store=coffee — net::ERR_TIMED_OUT"
+        "GET https://www.delaemdigital.com/demo/coffee — net::ERR_TIMED_OUT"
       ]
     },
     {
@@ -3887,12 +3877,12 @@
         "width": 390,
         "height": 844
       },
-      "status": null,
-      "navigationError": "page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/coffee/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/coffee/manage\", waiting until \"domcontentloaded\"\n",
+      "status": 404,
+      "navigationError": null,
       "screenshotPath": "visual-audit/mobile-390/coffee--seller-panel.png",
-      "title": "",
-      "finalUrl": "chrome-error://chromewebdata/",
-      "textLength": 0,
+      "title": "Страница не найдена | Делаем Диджитал",
+      "finalUrl": "https://delaemdigital.com/demo/coffee/manage",
+      "textLength": 123,
       "viewportWidth": 390,
       "scrollWidth": 390,
       "scrollHeight": 844,
@@ -3902,16 +3892,15 @@
       "cls": 0,
       "layoutShifts": [],
       "nextErrorOverlay": false,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "Failed to load resource: the server responded with a status of 404 ()"
+      ],
       "pageErrors": [
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/coffee\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/coffee\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/coffee/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/coffee/manage\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=coffee\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=coffee\", waiting until \"domcontentloaded\"\n"
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/coffee\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/coffee\", waiting until \"domcontentloaded\"\n"
       ],
       "requestFailures": [
-        "GET https://www.delaemdigital.com/demo/coffee — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/demo/coffee/manage — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/buyer?store=coffee — net::ERR_TIMED_OUT"
+        "GET https://www.delaemdigital.com/demo/coffee — net::ERR_TIMED_OUT"
       ]
     },
     {
@@ -3936,16 +3925,15 @@
       "cls": 0,
       "layoutShifts": [],
       "nextErrorOverlay": false,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "Failed to load resource: the server responded with a status of 404 ()"
+      ],
       "pageErrors": [
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/coffee\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/coffee\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/coffee/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/coffee/manage\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=coffee\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=coffee\", waiting until \"domcontentloaded\"\n"
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/coffee\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/coffee\", waiting until \"domcontentloaded\"\n"
       ],
       "requestFailures": [
-        "GET https://www.delaemdigital.com/demo/coffee — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/demo/coffee/manage — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/buyer?store=coffee — net::ERR_TIMED_OUT"
+        "GET https://www.delaemdigital.com/demo/coffee — net::ERR_TIMED_OUT"
       ]
     },
     {
@@ -3955,15 +3943,15 @@
         "width": 390,
         "height": 844
       },
-      "status": 404,
-      "navigationError": null,
+      "status": null,
+      "navigationError": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=cosmetics\", waiting until \"domcontentloaded\"\n",
       "screenshotPath": "visual-audit/mobile-390/cosmetics--buyer-account.png",
-      "title": "Страница не найдена | Делаем Диджитал",
-      "finalUrl": "https://delaemdigital.com/buyer?store=cosmetics",
-      "textLength": 123,
-      "viewportWidth": 390,
-      "scrollWidth": 390,
-      "scrollHeight": 844,
+      "title": "",
+      "finalUrl": "https://delaemdigital.com/demo/cosmetics/manage",
+      "textLength": 0,
+      "viewportWidth": 0,
+      "scrollWidth": 0,
+      "scrollHeight": 0,
       "horizontalOverflow": false,
       "overflowElements": [],
       "brokenImages": [],
@@ -3972,11 +3960,15 @@
       "nextErrorOverlay": false,
       "consoleErrors": [
         "Failed to load resource: the server responded with a status of 404 ()",
-        "Failed to load resource: the server responded with a status of 404 ()",
         "Failed to load resource: the server responded with a status of 404 ()"
       ],
-      "pageErrors": [],
-      "requestFailures": []
+      "pageErrors": [
+        "navigation: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=cosmetics\", waiting until \"domcontentloaded\"\n",
+        "screenshot: page.screenshot: Timeout 45000ms exceeded.\nCall log:\n  - taking page screenshot\n    - disabled all CSS animations\n  - waiting for fonts to load...\n  - fonts loaded\n"
+      ],
+      "requestFailures": [
+        "GET https://www.delaemdigital.com/buyer?store=cosmetics — net::ERR_TIMED_OUT"
+      ]
     },
     {
       "state": "cosmetics--seller-panel",
@@ -4002,11 +3994,15 @@
       "nextErrorOverlay": false,
       "consoleErrors": [
         "Failed to load resource: the server responded with a status of 404 ()",
-        "Failed to load resource: the server responded with a status of 404 ()",
         "Failed to load resource: the server responded with a status of 404 ()"
       ],
-      "pageErrors": [],
-      "requestFailures": []
+      "pageErrors": [
+        "navigation: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=cosmetics\", waiting until \"domcontentloaded\"\n",
+        "screenshot: page.screenshot: Timeout 45000ms exceeded.\nCall log:\n  - taking page screenshot\n    - disabled all CSS animations\n  - waiting for fonts to load...\n  - fonts loaded\n"
+      ],
+      "requestFailures": [
+        "GET https://www.delaemdigital.com/buyer?store=cosmetics — net::ERR_TIMED_OUT"
+      ]
     },
     {
       "state": "cosmetics--store",
@@ -4032,11 +4028,15 @@
       "nextErrorOverlay": false,
       "consoleErrors": [
         "Failed to load resource: the server responded with a status of 404 ()",
-        "Failed to load resource: the server responded with a status of 404 ()",
         "Failed to load resource: the server responded with a status of 404 ()"
       ],
-      "pageErrors": [],
-      "requestFailures": []
+      "pageErrors": [
+        "navigation: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=cosmetics\", waiting until \"domcontentloaded\"\n",
+        "screenshot: page.screenshot: Timeout 45000ms exceeded.\nCall log:\n  - taking page screenshot\n    - disabled all CSS animations\n  - waiting for fonts to load...\n  - fonts loaded\n"
+      ],
+      "requestFailures": [
+        "GET https://www.delaemdigital.com/buyer?store=cosmetics — net::ERR_TIMED_OUT"
+      ]
     },
     {
       "state": "doors--buyer-account",
@@ -4045,12 +4045,12 @@
         "width": 390,
         "height": 844
       },
-      "status": null,
-      "navigationError": "page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=doors\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=doors\", waiting until \"domcontentloaded\"\n",
+      "status": 404,
+      "navigationError": null,
       "screenshotPath": "visual-audit/mobile-390/doors--buyer-account.png",
-      "title": "",
-      "finalUrl": "chrome-error://chromewebdata/",
-      "textLength": 0,
+      "title": "Страница не найдена | Делаем Диджитал",
+      "finalUrl": "https://delaemdigital.com/buyer?store=doors",
+      "textLength": 123,
       "viewportWidth": 390,
       "scrollWidth": 390,
       "scrollHeight": 844,
@@ -4060,17 +4060,13 @@
       "cls": 0,
       "layoutShifts": [],
       "nextErrorOverlay": false,
-      "consoleErrors": [],
-      "pageErrors": [
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/doors\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/doors\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/doors/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/doors/manage\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=doors\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=doors\", waiting until \"domcontentloaded\"\n"
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "Failed to load resource: the server responded with a status of 404 ()"
       ],
-      "requestFailures": [
-        "GET https://www.delaemdigital.com/demo/doors — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/demo/doors/manage — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/buyer?store=doors — net::ERR_TIMED_OUT"
-      ]
+      "pageErrors": [],
+      "requestFailures": []
     },
     {
       "state": "doors--seller-panel",
@@ -4079,12 +4075,12 @@
         "width": 390,
         "height": 844
       },
-      "status": null,
-      "navigationError": "page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/doors/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/doors/manage\", waiting until \"domcontentloaded\"\n",
+      "status": 404,
+      "navigationError": null,
       "screenshotPath": "visual-audit/mobile-390/doors--seller-panel.png",
-      "title": "",
-      "finalUrl": "chrome-error://chromewebdata/",
-      "textLength": 0,
+      "title": "Страница не найдена | Делаем Диджитал",
+      "finalUrl": "https://delaemdigital.com/demo/doors/manage",
+      "textLength": 123,
       "viewportWidth": 390,
       "scrollWidth": 390,
       "scrollHeight": 844,
@@ -4094,17 +4090,13 @@
       "cls": 0,
       "layoutShifts": [],
       "nextErrorOverlay": false,
-      "consoleErrors": [],
-      "pageErrors": [
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/doors\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/doors\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/doors/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/doors/manage\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=doors\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=doors\", waiting until \"domcontentloaded\"\n"
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "Failed to load resource: the server responded with a status of 404 ()"
       ],
-      "requestFailures": [
-        "GET https://www.delaemdigital.com/demo/doors — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/demo/doors/manage — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/buyer?store=doors — net::ERR_TIMED_OUT"
-      ]
+      "pageErrors": [],
+      "requestFailures": []
     },
     {
       "state": "doors--store",
@@ -4113,12 +4105,12 @@
         "width": 390,
         "height": 844
       },
-      "status": null,
-      "navigationError": "page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/doors\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/doors\", waiting until \"domcontentloaded\"\n",
+      "status": 404,
+      "navigationError": null,
       "screenshotPath": "visual-audit/mobile-390/doors--store.png",
-      "title": "",
-      "finalUrl": "chrome-error://chromewebdata/",
-      "textLength": 0,
+      "title": "Страница не найдена | Делаем Диджитал",
+      "finalUrl": "https://delaemdigital.com/demo/doors",
+      "textLength": 123,
       "viewportWidth": 390,
       "scrollWidth": 390,
       "scrollHeight": 844,
@@ -4128,17 +4120,13 @@
       "cls": 0,
       "layoutShifts": [],
       "nextErrorOverlay": false,
-      "consoleErrors": [],
-      "pageErrors": [
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/doors\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/doors\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/doors/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/doors/manage\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=doors\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=doors\", waiting until \"domcontentloaded\"\n"
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "Failed to load resource: the server responded with a status of 404 ()"
       ],
-      "requestFailures": [
-        "GET https://www.delaemdigital.com/demo/doors — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/demo/doors/manage — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/buyer?store=doors — net::ERR_TIMED_OUT"
-      ]
+      "pageErrors": [],
+      "requestFailures": []
     },
     {
       "state": "electronics--buyer-account",
@@ -4453,12 +4441,12 @@
         "width": 390,
         "height": 844
       },
-      "status": 404,
-      "navigationError": null,
+      "status": null,
+      "navigationError": "page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=flowers\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=flowers\", waiting until \"domcontentloaded\"\n",
       "screenshotPath": "visual-audit/mobile-390/flowers--buyer-account.png",
-      "title": "Страница не найдена | Делаем Диджитал",
-      "finalUrl": "https://delaemdigital.com/buyer?store=flowers",
-      "textLength": 123,
+      "title": "",
+      "finalUrl": "chrome-error://chromewebdata/",
+      "textLength": 0,
       "viewportWidth": 390,
       "scrollWidth": 390,
       "scrollHeight": 844,
@@ -4468,15 +4456,16 @@
       "cls": 0,
       "layoutShifts": [],
       "nextErrorOverlay": false,
-      "consoleErrors": [
-        "Failed to load resource: the server responded with a status of 404 ()",
-        "Failed to load resource: the server responded with a status of 404 ()"
-      ],
+      "consoleErrors": [],
       "pageErrors": [
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/flowers\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/flowers\", waiting until \"domcontentloaded\"\n"
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/flowers\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/flowers\", waiting until \"domcontentloaded\"\n",
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/flowers/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/flowers/manage\", waiting until \"domcontentloaded\"\n",
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=flowers\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=flowers\", waiting until \"domcontentloaded\"\n"
       ],
       "requestFailures": [
-        "GET https://www.delaemdigital.com/demo/flowers — net::ERR_TIMED_OUT"
+        "GET https://www.delaemdigital.com/demo/flowers — net::ERR_TIMED_OUT",
+        "GET https://www.delaemdigital.com/demo/flowers/manage — net::ERR_TIMED_OUT",
+        "GET https://www.delaemdigital.com/buyer?store=flowers — net::ERR_TIMED_OUT"
       ]
     },
     {
@@ -4486,12 +4475,12 @@
         "width": 390,
         "height": 844
       },
-      "status": 404,
-      "navigationError": null,
+      "status": null,
+      "navigationError": "page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/flowers/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/flowers/manage\", waiting until \"domcontentloaded\"\n",
       "screenshotPath": "visual-audit/mobile-390/flowers--seller-panel.png",
-      "title": "Страница не найдена | Делаем Диджитал",
-      "finalUrl": "https://delaemdigital.com/demo/flowers/manage",
-      "textLength": 123,
+      "title": "",
+      "finalUrl": "chrome-error://chromewebdata/",
+      "textLength": 0,
       "viewportWidth": 390,
       "scrollWidth": 390,
       "scrollHeight": 844,
@@ -4501,15 +4490,16 @@
       "cls": 0,
       "layoutShifts": [],
       "nextErrorOverlay": false,
-      "consoleErrors": [
-        "Failed to load resource: the server responded with a status of 404 ()",
-        "Failed to load resource: the server responded with a status of 404 ()"
-      ],
+      "consoleErrors": [],
       "pageErrors": [
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/flowers\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/flowers\", waiting until \"domcontentloaded\"\n"
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/flowers\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/flowers\", waiting until \"domcontentloaded\"\n",
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/flowers/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/flowers/manage\", waiting until \"domcontentloaded\"\n",
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=flowers\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=flowers\", waiting until \"domcontentloaded\"\n"
       ],
       "requestFailures": [
-        "GET https://www.delaemdigital.com/demo/flowers — net::ERR_TIMED_OUT"
+        "GET https://www.delaemdigital.com/demo/flowers — net::ERR_TIMED_OUT",
+        "GET https://www.delaemdigital.com/demo/flowers/manage — net::ERR_TIMED_OUT",
+        "GET https://www.delaemdigital.com/buyer?store=flowers — net::ERR_TIMED_OUT"
       ]
     },
     {
@@ -4534,15 +4524,16 @@
       "cls": 0,
       "layoutShifts": [],
       "nextErrorOverlay": false,
-      "consoleErrors": [
-        "Failed to load resource: the server responded with a status of 404 ()",
-        "Failed to load resource: the server responded with a status of 404 ()"
-      ],
+      "consoleErrors": [],
       "pageErrors": [
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/flowers\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/flowers\", waiting until \"domcontentloaded\"\n"
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/flowers\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/flowers\", waiting until \"domcontentloaded\"\n",
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/flowers/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/flowers/manage\", waiting until \"domcontentloaded\"\n",
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=flowers\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=flowers\", waiting until \"domcontentloaded\"\n"
       ],
       "requestFailures": [
-        "GET https://www.delaemdigital.com/demo/flowers — net::ERR_TIMED_OUT"
+        "GET https://www.delaemdigital.com/demo/flowers — net::ERR_TIMED_OUT",
+        "GET https://www.delaemdigital.com/demo/flowers/manage — net::ERR_TIMED_OUT",
+        "GET https://www.delaemdigital.com/buyer?store=flowers — net::ERR_TIMED_OUT"
       ]
     },
     {
@@ -4552,12 +4543,12 @@
         "width": 390,
         "height": 844
       },
-      "status": null,
-      "navigationError": "page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=food-delivery\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=food-delivery\", waiting until \"domcontentloaded\"\n",
+      "status": 404,
+      "navigationError": null,
       "screenshotPath": "visual-audit/mobile-390/food-delivery--buyer-account.png",
-      "title": "",
-      "finalUrl": "chrome-error://chromewebdata/",
-      "textLength": 0,
+      "title": "Страница не найдена | Делаем Диджитал",
+      "finalUrl": "https://delaemdigital.com/buyer?store=food-delivery",
+      "textLength": 123,
       "viewportWidth": 390,
       "scrollWidth": 390,
       "scrollHeight": 844,
@@ -4567,17 +4558,13 @@
       "cls": 0,
       "layoutShifts": [],
       "nextErrorOverlay": false,
-      "consoleErrors": [],
-      "pageErrors": [
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/food-delivery\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/food-delivery\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/food-delivery/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/food-delivery/manage\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=food-delivery\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=food-delivery\", waiting until \"domcontentloaded\"\n"
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "Failed to load resource: the server responded with a status of 404 ()"
       ],
-      "requestFailures": [
-        "GET https://www.delaemdigital.com/demo/food-delivery — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/demo/food-delivery/manage — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/buyer?store=food-delivery — net::ERR_TIMED_OUT"
-      ]
+      "pageErrors": [],
+      "requestFailures": []
     },
     {
       "state": "food-delivery--seller-panel",
@@ -4586,12 +4573,12 @@
         "width": 390,
         "height": 844
       },
-      "status": null,
-      "navigationError": "page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/food-delivery/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/food-delivery/manage\", waiting until \"domcontentloaded\"\n",
+      "status": 404,
+      "navigationError": null,
       "screenshotPath": "visual-audit/mobile-390/food-delivery--seller-panel.png",
-      "title": "",
-      "finalUrl": "chrome-error://chromewebdata/",
-      "textLength": 0,
+      "title": "Страница не найдена | Делаем Диджитал",
+      "finalUrl": "https://delaemdigital.com/demo/food-delivery/manage",
+      "textLength": 123,
       "viewportWidth": 390,
       "scrollWidth": 390,
       "scrollHeight": 844,
@@ -4601,17 +4588,13 @@
       "cls": 0,
       "layoutShifts": [],
       "nextErrorOverlay": false,
-      "consoleErrors": [],
-      "pageErrors": [
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/food-delivery\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/food-delivery\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/food-delivery/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/food-delivery/manage\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=food-delivery\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=food-delivery\", waiting until \"domcontentloaded\"\n"
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "Failed to load resource: the server responded with a status of 404 ()"
       ],
-      "requestFailures": [
-        "GET https://www.delaemdigital.com/demo/food-delivery — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/demo/food-delivery/manage — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/buyer?store=food-delivery — net::ERR_TIMED_OUT"
-      ]
+      "pageErrors": [],
+      "requestFailures": []
     },
     {
       "state": "food-delivery--store",
@@ -4620,12 +4603,12 @@
         "width": 390,
         "height": 844
       },
-      "status": null,
-      "navigationError": "page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/food-delivery\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/food-delivery\", waiting until \"domcontentloaded\"\n",
+      "status": 404,
+      "navigationError": null,
       "screenshotPath": "visual-audit/mobile-390/food-delivery--store.png",
-      "title": "",
-      "finalUrl": "chrome-error://chromewebdata/",
-      "textLength": 0,
+      "title": "Страница не найдена | Делаем Диджитал",
+      "finalUrl": "https://delaemdigital.com/demo/food-delivery",
+      "textLength": 123,
       "viewportWidth": 390,
       "scrollWidth": 390,
       "scrollHeight": 844,
@@ -4635,17 +4618,13 @@
       "cls": 0,
       "layoutShifts": [],
       "nextErrorOverlay": false,
-      "consoleErrors": [],
-      "pageErrors": [
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/food-delivery\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/food-delivery\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/food-delivery/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/food-delivery/manage\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=food-delivery\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=food-delivery\", waiting until \"domcontentloaded\"\n"
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "Failed to load resource: the server responded with a status of 404 ()"
       ],
-      "requestFailures": [
-        "GET https://www.delaemdigital.com/demo/food-delivery — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/demo/food-delivery/manage — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/buyer?store=food-delivery — net::ERR_TIMED_OUT"
-      ]
+      "pageErrors": [],
+      "requestFailures": []
     },
     {
       "state": "furniture--buyer-account",
@@ -5194,12 +5173,12 @@
         "width": 390,
         "height": 844
       },
-      "status": null,
-      "navigationError": "page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=lighting\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=lighting\", waiting until \"domcontentloaded\"\n",
+      "status": 404,
+      "navigationError": null,
       "screenshotPath": "visual-audit/mobile-390/lighting--buyer-account.png",
-      "title": "",
-      "finalUrl": "chrome-error://chromewebdata/",
-      "textLength": 0,
+      "title": "Страница не найдена | Делаем Диджитал",
+      "finalUrl": "https://delaemdigital.com/buyer?store=lighting",
+      "textLength": 123,
       "viewportWidth": 390,
       "scrollWidth": 390,
       "scrollHeight": 844,
@@ -5209,16 +5188,15 @@
       "cls": 0,
       "layoutShifts": [],
       "nextErrorOverlay": false,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "Failed to load resource: the server responded with a status of 404 ()"
+      ],
       "pageErrors": [
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/lighting\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/lighting\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/lighting/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/lighting/manage\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=lighting\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=lighting\", waiting until \"domcontentloaded\"\n"
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/lighting\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/lighting\", waiting until \"domcontentloaded\"\n"
       ],
       "requestFailures": [
-        "GET https://www.delaemdigital.com/demo/lighting — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/demo/lighting/manage — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/buyer?store=lighting — net::ERR_TIMED_OUT"
+        "GET https://www.delaemdigital.com/demo/lighting — net::ERR_TIMED_OUT"
       ]
     },
     {
@@ -5228,12 +5206,12 @@
         "width": 390,
         "height": 844
       },
-      "status": null,
-      "navigationError": "page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/lighting/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/lighting/manage\", waiting until \"domcontentloaded\"\n",
+      "status": 404,
+      "navigationError": null,
       "screenshotPath": "visual-audit/mobile-390/lighting--seller-panel.png",
-      "title": "",
-      "finalUrl": "chrome-error://chromewebdata/",
-      "textLength": 0,
+      "title": "Страница не найдена | Делаем Диджитал",
+      "finalUrl": "https://delaemdigital.com/demo/lighting/manage",
+      "textLength": 123,
       "viewportWidth": 390,
       "scrollWidth": 390,
       "scrollHeight": 844,
@@ -5243,16 +5221,15 @@
       "cls": 0,
       "layoutShifts": [],
       "nextErrorOverlay": false,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "Failed to load resource: the server responded with a status of 404 ()"
+      ],
       "pageErrors": [
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/lighting\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/lighting\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/lighting/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/lighting/manage\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=lighting\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=lighting\", waiting until \"domcontentloaded\"\n"
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/lighting\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/lighting\", waiting until \"domcontentloaded\"\n"
       ],
       "requestFailures": [
-        "GET https://www.delaemdigital.com/demo/lighting — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/demo/lighting/manage — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/buyer?store=lighting — net::ERR_TIMED_OUT"
+        "GET https://www.delaemdigital.com/demo/lighting — net::ERR_TIMED_OUT"
       ]
     },
     {
@@ -5277,16 +5254,15 @@
       "cls": 0,
       "layoutShifts": [],
       "nextErrorOverlay": false,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "Failed to load resource: the server responded with a status of 404 ()"
+      ],
       "pageErrors": [
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/lighting\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/lighting\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/lighting/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/lighting/manage\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=lighting\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=lighting\", waiting until \"domcontentloaded\"\n"
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/lighting\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/lighting\", waiting until \"domcontentloaded\"\n"
       ],
       "requestFailures": [
-        "GET https://www.delaemdigital.com/demo/lighting — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/demo/lighting/manage — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/buyer?store=lighting — net::ERR_TIMED_OUT"
+        "GET https://www.delaemdigital.com/demo/lighting — net::ERR_TIMED_OUT"
       ]
     },
     {
@@ -5296,12 +5272,12 @@
         "width": 390,
         "height": 844
       },
-      "status": null,
-      "navigationError": "page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=meat-fish\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=meat-fish\", waiting until \"domcontentloaded\"\n",
+      "status": 404,
+      "navigationError": null,
       "screenshotPath": "visual-audit/mobile-390/meat-fish--buyer-account.png",
-      "title": "",
-      "finalUrl": "chrome-error://chromewebdata/",
-      "textLength": 0,
+      "title": "Страница не найдена | Делаем Диджитал",
+      "finalUrl": "https://delaemdigital.com/buyer?store=meat-fish",
+      "textLength": 123,
       "viewportWidth": 390,
       "scrollWidth": 390,
       "scrollHeight": 844,
@@ -5311,17 +5287,13 @@
       "cls": 0,
       "layoutShifts": [],
       "nextErrorOverlay": false,
-      "consoleErrors": [],
-      "pageErrors": [
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/meat-fish\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/meat-fish\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/meat-fish/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/meat-fish/manage\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=meat-fish\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=meat-fish\", waiting until \"domcontentloaded\"\n"
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "Failed to load resource: the server responded with a status of 404 ()"
       ],
-      "requestFailures": [
-        "GET https://www.delaemdigital.com/demo/meat-fish — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/demo/meat-fish/manage — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/buyer?store=meat-fish — net::ERR_TIMED_OUT"
-      ]
+      "pageErrors": [],
+      "requestFailures": []
     },
     {
       "state": "meat-fish--seller-panel",
@@ -5330,12 +5302,12 @@
         "width": 390,
         "height": 844
       },
-      "status": null,
-      "navigationError": "page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/meat-fish/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/meat-fish/manage\", waiting until \"domcontentloaded\"\n",
+      "status": 404,
+      "navigationError": null,
       "screenshotPath": "visual-audit/mobile-390/meat-fish--seller-panel.png",
-      "title": "",
-      "finalUrl": "chrome-error://chromewebdata/",
-      "textLength": 0,
+      "title": "Страница не найдена | Делаем Диджитал",
+      "finalUrl": "https://delaemdigital.com/demo/meat-fish/manage",
+      "textLength": 123,
       "viewportWidth": 390,
       "scrollWidth": 390,
       "scrollHeight": 844,
@@ -5345,17 +5317,13 @@
       "cls": 0,
       "layoutShifts": [],
       "nextErrorOverlay": false,
-      "consoleErrors": [],
-      "pageErrors": [
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/meat-fish\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/meat-fish\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/meat-fish/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/meat-fish/manage\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=meat-fish\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=meat-fish\", waiting until \"domcontentloaded\"\n"
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "Failed to load resource: the server responded with a status of 404 ()"
       ],
-      "requestFailures": [
-        "GET https://www.delaemdigital.com/demo/meat-fish — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/demo/meat-fish/manage — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/buyer?store=meat-fish — net::ERR_TIMED_OUT"
-      ]
+      "pageErrors": [],
+      "requestFailures": []
     },
     {
       "state": "meat-fish--store",
@@ -5364,12 +5332,12 @@
         "width": 390,
         "height": 844
       },
-      "status": null,
-      "navigationError": "page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/meat-fish\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/meat-fish\", waiting until \"domcontentloaded\"\n",
+      "status": 404,
+      "navigationError": null,
       "screenshotPath": "visual-audit/mobile-390/meat-fish--store.png",
-      "title": "",
-      "finalUrl": "chrome-error://chromewebdata/",
-      "textLength": 0,
+      "title": "Страница не найдена | Делаем Диджитал",
+      "finalUrl": "https://delaemdigital.com/demo/meat-fish",
+      "textLength": 123,
       "viewportWidth": 390,
       "scrollWidth": 390,
       "scrollHeight": 844,
@@ -5379,17 +5347,13 @@
       "cls": 0,
       "layoutShifts": [],
       "nextErrorOverlay": false,
-      "consoleErrors": [],
-      "pageErrors": [
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/meat-fish\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/meat-fish\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/meat-fish/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/meat-fish/manage\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=meat-fish\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=meat-fish\", waiting until \"domcontentloaded\"\n"
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "Failed to load resource: the server responded with a status of 404 ()"
       ],
-      "requestFailures": [
-        "GET https://www.delaemdigital.com/demo/meat-fish — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/demo/meat-fish/manage — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/buyer?store=meat-fish — net::ERR_TIMED_OUT"
-      ]
+      "pageErrors": [],
+      "requestFailures": []
     },
     {
       "state": "optics--buyer-account",
@@ -5602,12 +5566,12 @@
         "width": 390,
         "height": 844
       },
-      "status": null,
-      "navigationError": "page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=plumbing\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=plumbing\", waiting until \"domcontentloaded\"\n",
+      "status": 404,
+      "navigationError": null,
       "screenshotPath": "visual-audit/mobile-390/plumbing--buyer-account.png",
-      "title": "",
-      "finalUrl": "chrome-error://chromewebdata/",
-      "textLength": 0,
+      "title": "Страница не найдена | Делаем Диджитал",
+      "finalUrl": "https://delaemdigital.com/buyer?store=plumbing",
+      "textLength": 123,
       "viewportWidth": 390,
       "scrollWidth": 390,
       "scrollHeight": 844,
@@ -5617,16 +5581,15 @@
       "cls": 0,
       "layoutShifts": [],
       "nextErrorOverlay": false,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "Failed to load resource: the server responded with a status of 404 ()"
+      ],
       "pageErrors": [
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/plumbing\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/plumbing\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/plumbing/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/plumbing/manage\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=plumbing\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=plumbing\", waiting until \"domcontentloaded\"\n"
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/plumbing\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/plumbing\", waiting until \"domcontentloaded\"\n"
       ],
       "requestFailures": [
-        "GET https://www.delaemdigital.com/demo/plumbing — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/demo/plumbing/manage — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/buyer?store=plumbing — net::ERR_TIMED_OUT"
+        "GET https://www.delaemdigital.com/demo/plumbing — net::ERR_TIMED_OUT"
       ]
     },
     {
@@ -5636,12 +5599,12 @@
         "width": 390,
         "height": 844
       },
-      "status": null,
-      "navigationError": "page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/plumbing/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/plumbing/manage\", waiting until \"domcontentloaded\"\n",
+      "status": 404,
+      "navigationError": null,
       "screenshotPath": "visual-audit/mobile-390/plumbing--seller-panel.png",
-      "title": "",
-      "finalUrl": "chrome-error://chromewebdata/",
-      "textLength": 0,
+      "title": "Страница не найдена | Делаем Диджитал",
+      "finalUrl": "https://delaemdigital.com/demo/plumbing/manage",
+      "textLength": 123,
       "viewportWidth": 390,
       "scrollWidth": 390,
       "scrollHeight": 844,
@@ -5651,16 +5614,15 @@
       "cls": 0,
       "layoutShifts": [],
       "nextErrorOverlay": false,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "Failed to load resource: the server responded with a status of 404 ()"
+      ],
       "pageErrors": [
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/plumbing\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/plumbing\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/plumbing/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/plumbing/manage\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=plumbing\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=plumbing\", waiting until \"domcontentloaded\"\n"
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/plumbing\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/plumbing\", waiting until \"domcontentloaded\"\n"
       ],
       "requestFailures": [
-        "GET https://www.delaemdigital.com/demo/plumbing — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/demo/plumbing/manage — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/buyer?store=plumbing — net::ERR_TIMED_OUT"
+        "GET https://www.delaemdigital.com/demo/plumbing — net::ERR_TIMED_OUT"
       ]
     },
     {
@@ -5685,16 +5647,15 @@
       "cls": 0,
       "layoutShifts": [],
       "nextErrorOverlay": false,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "Failed to load resource: the server responded with a status of 404 ()"
+      ],
       "pageErrors": [
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/plumbing\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/plumbing\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/plumbing/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/plumbing/manage\", waiting until \"domcontentloaded\"\n",
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=plumbing\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=plumbing\", waiting until \"domcontentloaded\"\n"
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/plumbing\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/plumbing\", waiting until \"domcontentloaded\"\n"
       ],
       "requestFailures": [
-        "GET https://www.delaemdigital.com/demo/plumbing — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/demo/plumbing/manage — net::ERR_TIMED_OUT",
-        "GET https://www.delaemdigital.com/buyer?store=plumbing — net::ERR_TIMED_OUT"
+        "GET https://www.delaemdigital.com/demo/plumbing — net::ERR_TIMED_OUT"
       ]
     },
     {
@@ -6211,12 +6172,12 @@
         "width": 390,
         "height": 844
       },
-      "status": 404,
-      "navigationError": null,
+      "status": null,
+      "navigationError": "page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=tools\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=tools\", waiting until \"domcontentloaded\"\n",
       "screenshotPath": "visual-audit/mobile-390/tools--buyer-account.png",
-      "title": "Страница не найдена | Делаем Диджитал",
-      "finalUrl": "https://delaemdigital.com/buyer?store=tools",
-      "textLength": 123,
+      "title": "",
+      "finalUrl": "chrome-error://chromewebdata/",
+      "textLength": 0,
       "viewportWidth": 390,
       "scrollWidth": 390,
       "scrollHeight": 844,
@@ -6226,15 +6187,16 @@
       "cls": 0,
       "layoutShifts": [],
       "nextErrorOverlay": false,
-      "consoleErrors": [
-        "Failed to load resource: the server responded with a status of 404 ()",
-        "Failed to load resource: the server responded with a status of 404 ()"
-      ],
+      "consoleErrors": [],
       "pageErrors": [
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/tools\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/tools\", waiting until \"domcontentloaded\"\n"
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/tools\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/tools\", waiting until \"domcontentloaded\"\n",
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/tools/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/tools/manage\", waiting until \"domcontentloaded\"\n",
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=tools\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=tools\", waiting until \"domcontentloaded\"\n"
       ],
       "requestFailures": [
-        "GET https://www.delaemdigital.com/demo/tools — net::ERR_TIMED_OUT"
+        "GET https://www.delaemdigital.com/demo/tools — net::ERR_TIMED_OUT",
+        "GET https://www.delaemdigital.com/demo/tools/manage — net::ERR_TIMED_OUT",
+        "GET https://www.delaemdigital.com/buyer?store=tools — net::ERR_TIMED_OUT"
       ]
     },
     {
@@ -6244,12 +6206,12 @@
         "width": 390,
         "height": 844
       },
-      "status": 404,
-      "navigationError": null,
+      "status": null,
+      "navigationError": "page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/tools/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/tools/manage\", waiting until \"domcontentloaded\"\n",
       "screenshotPath": "visual-audit/mobile-390/tools--seller-panel.png",
-      "title": "Страница не найдена | Делаем Диджитал",
-      "finalUrl": "https://delaemdigital.com/demo/tools/manage",
-      "textLength": 123,
+      "title": "",
+      "finalUrl": "chrome-error://chromewebdata/",
+      "textLength": 0,
       "viewportWidth": 390,
       "scrollWidth": 390,
       "scrollHeight": 844,
@@ -6259,15 +6221,16 @@
       "cls": 0,
       "layoutShifts": [],
       "nextErrorOverlay": false,
-      "consoleErrors": [
-        "Failed to load resource: the server responded with a status of 404 ()",
-        "Failed to load resource: the server responded with a status of 404 ()"
-      ],
+      "consoleErrors": [],
       "pageErrors": [
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/tools\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/tools\", waiting until \"domcontentloaded\"\n"
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/tools\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/tools\", waiting until \"domcontentloaded\"\n",
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/tools/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/tools/manage\", waiting until \"domcontentloaded\"\n",
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=tools\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=tools\", waiting until \"domcontentloaded\"\n"
       ],
       "requestFailures": [
-        "GET https://www.delaemdigital.com/demo/tools — net::ERR_TIMED_OUT"
+        "GET https://www.delaemdigital.com/demo/tools — net::ERR_TIMED_OUT",
+        "GET https://www.delaemdigital.com/demo/tools/manage — net::ERR_TIMED_OUT",
+        "GET https://www.delaemdigital.com/buyer?store=tools — net::ERR_TIMED_OUT"
       ]
     },
     {
@@ -6292,25 +6255,26 @@
       "cls": 0,
       "layoutShifts": [],
       "nextErrorOverlay": false,
-      "consoleErrors": [
-        "Failed to load resource: the server responded with a status of 404 ()",
-        "Failed to load resource: the server responded with a status of 404 ()"
-      ],
+      "consoleErrors": [],
       "pageErrors": [
-        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/tools\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/tools\", waiting until \"domcontentloaded\"\n"
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/tools\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/tools\", waiting until \"domcontentloaded\"\n",
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/demo/tools/manage\nCall log:\n  - navigating to \"https://www.delaemdigital.com/demo/tools/manage\", waiting until \"domcontentloaded\"\n",
+        "navigation: page.goto: net::ERR_TIMED_OUT at https://www.delaemdigital.com/buyer?store=tools\nCall log:\n  - navigating to \"https://www.delaemdigital.com/buyer?store=tools\", waiting until \"domcontentloaded\"\n"
       ],
       "requestFailures": [
-        "GET https://www.delaemdigital.com/demo/tools — net::ERR_TIMED_OUT"
+        "GET https://www.delaemdigital.com/demo/tools — net::ERR_TIMED_OUT",
+        "GET https://www.delaemdigital.com/demo/tools/manage — net::ERR_TIMED_OUT",
+        "GET https://www.delaemdigital.com/buyer?store=tools — net::ERR_TIMED_OUT"
       ]
     }
   ],
   "summary": {
     "captures": 182,
-    "navigationFailures": 148,
-    "statusFailures": 33,
+    "navigationFailures": 137,
+    "statusFailures": 44,
     "horizontalOverflow": 0,
     "brokenImages": 0,
-    "browserErrors": 361,
+    "browserErrors": 362,
     "highCls": 0
   }
 }
